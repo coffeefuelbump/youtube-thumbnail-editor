@@ -1,5 +1,7 @@
 # Gemini Thumbnail Editor
 
+Lemme add this for edit
+
 ## 🌟 Connect & Learn More
 
 [![Join AI Community](https://img.shields.io/badge/🚀_Join-AI_Community_(FREE)-4F46E5?style=for-the-badge)](https://www.skool.com/ai-for-your-business)
