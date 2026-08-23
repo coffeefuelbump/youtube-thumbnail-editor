@@ -1,22 +1,7 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { editImage } from './services/geminiService';
 import { UploadIcon, SendIcon, ImageIcon, SparklesIcon, DownloadIcon, PaperclipIcon, XIcon, UndoIcon, RedoIcon } from './components/Icons';
-import type { ChatMessage } from './types';
-
-interface ImageState {
-    imageUrl: string;
-    mimeType: string;
-}
-
-const App: React.FC = () => {
-  const [chatHistory, setChatHistory] = useState<ChatMessage[]>([]);
-  const [historyStack, setHistoryStack] = useState<ImageState[]>([]);
-  const [historyIndex, setHistoryIndex] = useState<number>(-1);
-
-  const [contextImage, setContextImage] = useState<{ file: File, url: string, mimeType: string } | null>(null);
-  const [prompt, setPrompt] = useState<string>('');
-  const [isLoading, setIsLoading] = useState<boolean>(false);
-  const [error, setError] = useState<string | null>(null);
+import type { ChatMessage } fr
 
   const initialFileInputRef = useRef<HTMLInputElement>(null);
   const contextFileInputRef = useRef<HTMLInputElement>(null);
